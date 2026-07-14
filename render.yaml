@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: alex-curtis-slep-portfolio-v2
+    runtime: docker
+    plan: free
+    region: virginia
+    healthCheckPath: /readyz
+    autoDeployTrigger: checksPass

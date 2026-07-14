@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+/portfolio-v2
+/dist/
+/coverage.out
+*.log
