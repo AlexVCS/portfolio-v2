@@ -2,6 +2,8 @@
 
 A five-direction portfolio review built with [goFastr](https://github.com/DonaldMurillo/gofastr). Every concept uses the same verified biography, project history, links, imagery, and technology stack while exploring a genuinely different design system.
 
+[Open the live design review](https://alex-curtis-slep-portfolio-v2.onrender.com/)
+
 The review deployment is intentionally marked `noindex, nofollow`. It does not replace or configure the production portfolio domain.
 
 ## Concepts
